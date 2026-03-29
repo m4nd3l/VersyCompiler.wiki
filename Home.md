@@ -89,5 +89,3 @@ The Versy Compiler is built entirely in **C#** and uses these high-performance l
 
 ## Contributing
 Versy is [open source](https://github.com/m4nd3l/VersyCompiler). Feel free to fork the repo, report issues, or submit pull requests to help improve the language!
-
-**Made with ❤️ by M4nd3l**
