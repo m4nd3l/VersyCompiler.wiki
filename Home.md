@@ -62,7 +62,6 @@ To compile your code, open the terminal in your project folder and use the follo
 | `-t`, `--outputtk <path>` | **Debug:** Save the list of Lexer tokens to a file. |
 | `-a`, `--outputast <path>` | **Debug:** Save the generated Abstract Syntax Tree (AST). |
 | `-c`, `--csoutput <path>` | Export the generated C# code for debugging. |
-| `-s`, `--csprojoutput <path>` | Export the .csproj file, used later for compilation |
 | `-r`, `--run` | Automatically execute the program after a successful build. |
 | `-s`, `--singlefile` | Produces one single file. |
 
