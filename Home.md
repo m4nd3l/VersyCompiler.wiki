@@ -70,7 +70,6 @@ To compile your code, open the terminal in your project folder and use the follo
 ## Technical Stack
 The Versy Compiler is built entirely in **C#** and uses these high-performance libraries:
 * **[Spectre.Console](https://spectreconsole.net/):** For an interactive and styled terminal experience.
-* **[Microsoft.CodeAnalysis.CSharp](https://www.nuget.org/packages/Microsoft.CodeAnalysis.CSharp):** The Roslyn engine for high-speed code generation.
 * **[Dumpify](https://github.com/MoaidHathot/Dumpify):** For advanced visualization of internal data structures.
 
 ---
