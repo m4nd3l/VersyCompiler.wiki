@@ -23,6 +23,13 @@ Use `var` when you expect the data to update during the program's execution, suc
 
 ```rust
 var score: int = 0;
-score = 10;
+score = 10; // This is allowed because score is var and not const
 score = score + 5;
+```
+### 2. Constants (`const`)
+Use `const` when the data is fixed, usually used with values like `pi` or internal variables like `version`.
+
+```rust
+const version: string = "1.0.0";
+version = "2.0.0"; // Throws an error because the value of a constant cannot be changed
 ```
