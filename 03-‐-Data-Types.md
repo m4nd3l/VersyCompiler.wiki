@@ -75,6 +75,16 @@ var intpi: int = (int) pi;
 
 ---
 
+## Arrays
+Used for storing multiple values in one variable.
+```rust
+var prices: decimal[] = new decimal[6]; // 6 is the size of the array of decimals
+prices[0] = 1.31; // This indicates that he first value in the array will be 1.31
+prices = [1.31, 1.32, 1.33, 1.34, 1.35, 1.36]; // You can also initialize arrays with this syntax
+```
+
+---
+
 ## Casting
 Versy uses a special way to cast values:
 ```rust
