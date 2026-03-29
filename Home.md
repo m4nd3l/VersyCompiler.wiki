@@ -48,9 +48,9 @@ If successful, you will see the version info and author credits.
 1. **Download:** Get the latest installer from the [[Releases](https://github.com/m4nd3l/VersyCompiler/releases)](https://github.com/m4nd3l/VersyCompiler/releases) page.
 2. **Install:** Run the installer and follow the prompts. **Crucial:** Make sure to check the **"Add to PATH"** checkbox.
 3. **Verify:** Open a new CMD or PowerShell window and run:
-   ```bash
-   versy -v
-   ```
+```bash
+versy -v
+```
    If successful, you will see the version info and author credits.
 
 ---
