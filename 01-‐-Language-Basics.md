@@ -49,9 +49,9 @@ line3
 
 To dive deeper into the language specifications, check out the following guides:
 
-  * [Variables & Constants](https://github.com/m4nd3l/VersyCompiler/wiki/03-%E2%80%90-Variables-&-Constants)
-  * [Data Types](https://github.com/m4nd3l/VersyCompiler/wiki/04-%E2%80%90-Data-Types)
-  * [Arithmetic Operators](https://github.com/m4nd3l/VersyCompiler/wiki/05-%E2%80%90-Arithmetic-Operators)
+  * [Variables & Constants](https://github.com/m4nd3l/VersyCompiler/wiki/02-%E2%80%90-Variables-&-Constants)
+  * [Data Types](https://github.com/m4nd3l/VersyCompiler/wiki/03-%E2%80%90-Data-Types)
+  * [Arithmetic Operators](https://github.com/m4nd3l/VersyCompiler/wiki/04-%E2%80%90-Arithmetic-Operators)
 <!-- end list -->
 
 You can find everything in the sidebar, which contains all of the articles.
