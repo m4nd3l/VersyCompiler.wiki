@@ -59,7 +59,7 @@ If successful, you will see the version info and author credits.
 
 To compile your code, open the terminal in your project folder and use the following command:
 
-`versy <versy path> [arguments]`
+`versy <versy path> <output path> [arguments]`
 
 ### Available Arguments
 
@@ -67,7 +67,6 @@ To compile your code, open the terminal in your project folder and use the follo
 | :--- | :--- |
 | `-h`, `--help` | Show all available commands and usage instructions. |
 | `-v`, `--version` | Display the current compiler version. |
-| `-o`, `--output <path>` | Specify the name/path of the final `.exe` file. |
 | `-t`, `--outputtk <path>` | **Debug:** Save the list of Lexer tokens to a file. |
 | `-a`, `--outputast <path>` | **Debug:** Save the generated Abstract Syntax Tree (AST). |
 | `-c`, `--csoutput <path>` | Export the generated C# code for debugging. |
