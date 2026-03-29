@@ -82,6 +82,7 @@ var prices: decimal[] = new decimal[6]; // 6 is the size of the array of decimal
 prices[0] = 1.31; // This indicates that he first value in the array will be 1.31
 prices = [1.31, 1.32, 1.33, 1.34, 1.35, 1.36]; // You can also initialize arrays with this syntax
 ```
+Later in this wiki, you will be able to loop through arrays by using their .Length property
 
 ---
 
