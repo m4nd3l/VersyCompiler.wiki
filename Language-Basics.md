@@ -41,9 +41,9 @@ versy.println("Hello World");
 
 To dive deeper into the language specifications, check out the following guides:
 
-  * Variables & Constants
-  * Data Types
-  * Control Flow
-  * Operators
-
+  * [Variables & Constants](https://github.com/m4nd3l/VersyCompiler/wiki/Variables-&-Constants)
+  * [Data Types](https://github.com/m4nd3l/VersyCompiler/wiki/Data-Types)
+  * [Arithmetic Operators](https://github.com/m4nd3l/VersyCompiler/wiki/Arithmetic-Operators)
 <!-- end list -->
+
+You can find everything in the sidebar, which contains all of the articles
