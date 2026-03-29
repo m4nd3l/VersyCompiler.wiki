@@ -16,6 +16,7 @@ Versy focuses on the most essential data types to keep the language simple and p
 | `bool` | Logical values | `true` or `false` | `var isOpen: bool = true;` |
 | `char` | Character| Single chars wrapped in `' '` | `var l: char = 'l';` |
 | `object` | Anything | - | `var unknown: object = 'l';` | 
+
 ---
 
 ## Numeric Types
@@ -72,8 +73,15 @@ const pi: decimal = 3.14159;
 var intpi: int = (int) pi;
 ```
 
-----
+---
 
-### Type Inference (Future Feature)
-
-*Note: While currently you must specify types (e.g., `var x: int`), future versions of Versy may allow the compiler to "guess" the type based on the value.*
+## Casting
+Versy uses a special way to cast values:
+```rust
+var pi_decimal: decimal = 3.14159;
+var pi_integer: int = => int, pi_decimal
+```
+The structure to cast values is: `=> dataType, value`
+There are special cases though:
+* `string` to `int`: `var integer: int = versy.toInt("5");`
+* `string` to `decimal`: `var decimalNumber: decimal = versy.toDecimal("5.55");`
