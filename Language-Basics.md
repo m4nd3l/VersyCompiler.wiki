@@ -46,4 +46,4 @@ To dive deeper into the language specifications, check out the following guides:
   * [Arithmetic Operators](https://github.com/m4nd3l/VersyCompiler/wiki/Arithmetic-Operators)
 <!-- end list -->
 
-You can find everything in the sidebar, which contains all of the articles
+You can find everything in the sidebar, which contains all of the articles.
