@@ -32,14 +32,6 @@ if (isGreaterThan30) {
     result = "The circumference isn't bigger than 15.";
 }
 ```
-## Installation
-- Download: Get the latest installer from the [Releases](https://github.com/m4nd3l/VersyCompiler/releases) page.
-- Install: Run the installer and follow the prompts. Crucial: Make sure to check the "Add to PATH" checkbox.
-- Verify: Open a new CMD or PowerShell window and run:
-```Bash
-versy -v
-```
-If successful, you will see the version info and author credits.
 
 ---
 
