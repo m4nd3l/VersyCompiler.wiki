@@ -1,9 +1,5 @@
 # Versy Programming Language
 
-[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/m4nd3l/VersyCompiler/releases)
-[![Language](https://img.shields.io/badge/language-Versy-purple.svg)](#)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/m4nd3l/VersyCompiler/blob/main/LICENSE)
-
 **Versy** is a streamlined, statically-typed programming language created by **M4nd3l**.  
 It combines the architectural strength of C# and Java with a simplified, modern syntax designed for readability and rapid development.
 
