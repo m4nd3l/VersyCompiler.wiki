@@ -1,0 +1,79 @@
+# Data Types
+
+Versy is a **statically-typed** language. This means every variable and constant must have a defined type, allowing the compiler to catch errors before your program even runs.
+
+---
+
+## The Builtin Core Types
+
+Versy focuses on the most essential data types to keep the language simple and powerful.
+
+| Type | Description | Range / Format | Example |
+| :--- | :--- | :--- | :--- |
+| `int` | Whole numbers | from -2,147,483,648 to 2,147,483,647 | `var x: int = 42;` |
+| `decimal` | High-precision numbers | Supports fractions and large decimals | `const pi: decimal = 3.14159;` |
+| `string` | Text sequences | Characters wrapped in `" "` | `var name: string = "M4nd3l";` |
+| `bool` | Logical values | `true` or `false` | `var isOpen: bool = true;` |
+| `char` | Character| Single chars wrapped in `' '` | `var l: char = 'l';` |
+| `object` | Anything | - | `var unknown: object = 'l';` | 
+---
+
+## Numeric Types
+
+### Integers (`int`)
+Used for counting, indexing, or any math where fractions aren't needed.
+```rust
+var apples: int = 5;
+var negativeNum: int = -100;
+```
+
+-----
+
+### Decimals (`decimal`)
+Used for measurements, currency, or scientific calculations.<br> Versy treats decimals with high precision to avoid common floating-point errors.
+```rust
+var price: decimal = 19.99;
+var result: decimal = 0.0001;
+```
+Here is the raw Markdown for your **`Types.md`** file. I've organized it to show how Versy handles data clearly and strictly.
+
+-----
+
+## Text (`string`)
+Strings are used to store text. In Versy, strings are UTF-8 compatible, meaning they support emojis and special characters.
+```rust
+var greeting: string = "Hello, World!";
+var empty: string = ""; // An empty string
+```
+
+-----
+
+## Booleans (`bool`)
+
+Booleans represent a binary state: either `true` or `false`. They are the foundation of logic and control flow.
+
+```rust
+var isRunning: bool = true;
+var isFinished: bool = false;
+
+// Often used with comparisons
+var canAccess: bool = userAge >= 18;
+```
+
+-----
+
+## Type Safety & Conversions
+Versy is strict about types. You cannot assign a value of one type to a variable of another type without causing a compiler error.
+You can convert values between compatable types (ex. `decimal` to `int`)
+```rust
+var age: int = 25;
+// age = "Twenty-five"; // ERROR: Cannot assign 'string' to 'int'
+const pi: decimal = 3.14159;
+var intpi: int = (int) pi;
+```
+
+----
+
+### Type Inference (Future Feature)
+
+*Note: While currently you must specify types (e.g., `var x: int`), future versions of Versy may allow the compiler to "guess" the type based on the value.*
