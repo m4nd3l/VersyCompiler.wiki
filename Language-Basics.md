@@ -9,7 +9,7 @@ Welcome to the Versy basics guide. Versy is designed to be **intuitive**, removi
 In many languages, you need a `static void Main()` or a `public class Program` just to print "Hello World".<br>
 **In Versy, there is no Main method.** The compiler reads your file from top to bottom and executes the code exactly as it is written.
 
-### Example: java vs. Versy
+### Example: Java vs. Versy
 
 **Standard Java Approach:**
 ```java
@@ -33,7 +33,18 @@ versy.println("Hello World");
 4.  **Clean Exit:** Once the last line of the file is reached, the program terminates naturally.
 
 -----
-
+## Comments
+Comments are exactly the same as C# and Java:
+- Single line comments: `// Comment`
+- Multi line comments:
+```rust
+/*
+line1
+line2
+line3
+*/
+```
+-----
 ## Next Steps
 
 To dive deeper into the language specifications, check out the following guides:
