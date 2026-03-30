@@ -60,6 +60,7 @@ To compile your code, open the terminal in your project folder and use the follo
 | `-h`, `--help` | Show all available commands and usage instructions. |
 | `-v`, `--version` | Display the current compiler version. |
 | `-r`, `--run` | Automatically execute the program after a successful build. |
+| `-f`, `--singlefile` | Creates the .exe without any other files/dependencies. |
 | `-d`, `--debugfiles` | Creates a folder called `debug-info` which contains, tokens, ast, errors and the translated code. |
 
 ---
