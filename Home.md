@@ -59,11 +59,8 @@ To compile your code, open the terminal in your project folder and use the follo
 | :--- | :--- |
 | `-h`, `--help` | Show all available commands and usage instructions. |
 | `-v`, `--version` | Display the current compiler version. |
-| `-t`, `--outputtk <path>` | **Debug:** Save the list of Lexer tokens to a file. |
-| `-a`, `--outputast <path>` | **Debug:** Save the generated Abstract Syntax Tree (AST). |
-| `-c`, `--csoutput <path>` | Export the generated C# code for debugging. |
 | `-r`, `--run` | Automatically execute the program after a successful build. |
-| `-s`, `--singlefile` | Produces one single file. |
+| `-d`, `--debugfiles` | Creates a folder called `debug-info` which contains, tokens, ast, errors and the translated code. |
 
 ---
 
